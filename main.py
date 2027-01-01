@@ -2677,7 +2677,7 @@ class Game:
             Car((7000, 8950), world, "graphics/bus.png", (-20, -20), 800, 300),
             Car((8700, 4500), world, "graphics/celeste_copper.png", (-20, -20), 700, 300),
             Car((8700, 4660), world, "graphics/celeste_black.png", (-20, -20), 700, 300),
-            Car((8700, 4820), world, "graphics/bouboul_azur.png", (-20, -20), 900, 500),
+            Car((8700, 4820), world, "graphics/bouboul_turquoise.png", (-20, -20), 900, 500),
         ]
 
         # Parked buses share the solid body collision used by traffic buses.
